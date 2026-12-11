@@ -1,0 +1,45 @@
+# Attractor 4.4 - project dependencies
+# Tested environment: Windows, Python 3.12.13, NVIDIA RTX 5090.
+# Install a compatible CUDA-enabled PyTorch/torchvision pair FIRST.
+# Tested pair (CUDA 12.8 nightly):
+# torch==2.12.0.dev20260408+cu128
+# torchvision==0.27.0.dev20260407+cu128
+# Use a compatible available pair if these nightly wheels are unavailable.
+# Then run: python -m pip install -r requirements.txt
+# Model weights must be downloaded separately (see README).
+
+# GPU and vision
+torch
+torchvision
+numpy==2.0.1
+scipy==1.18.0
+opencv-python==5.0.0.93
+Pillow==11.1.0
+matplotlib==3.11.0
+ultralytics==8.4.95
+
+# Model inference and local model cache
+transformers==5.13.1
+huggingface-hub==1.23.0
+safetensors==0.8.0
+
+# Classical machine learning
+scikit-learn==1.9.0
+
+# Experimental Qwen and historical teacher pipeline
+accelerate==1.14.0
+qwen-vl-utils==0.0.14
+# P1/P4 are archived and require historical code/data restoration.
+# Optional SigLIP tokenizer: sentencepiece may be needed depending on
+# the model processor; this package was not in the tested environment.
+
+# Web application
+streamlit==1.64.0
+
+# Notebook execution and interactive output in VS Code
+ipython==9.14.1
+ipykernel==7.3.0
+ipywidgets==8.1.8
+
+# Versions above are from the working environment, not a full lockfile.
+# Transitive dependencies are resolved by pip.
